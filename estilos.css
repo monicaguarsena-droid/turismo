@@ -1,0 +1,288 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    
+    color: rgb(255, 255, 255);
+    line-height: 1.6;
+}
+header{
+    background-color: rgb(151, 62, 111);
+    box-shadow: 0 2PX 4PX rgba(0,0,0,0.1);
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.logo{
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+.nav-links li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3 ease;
+}
+.nav-links li a:hover{
+    color: #942020;
+}
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("https://2.bp.blogspot.com/-fEeKMNL3DVk/TvSrR0gWFgI/AAAAAAAADPI/-HuaeaEAXT4/s1600/mapa+del+huila.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.hero-content p{
+    font-size: 24px;
+    margin-bottom: 32px;
+}
+.hero-content h2{
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.menu-section{
+    padding: 120px 5%;
+    max-width: 1200px;
+    margin: 5px;
+}
+.section-title{
+    text-align: center;
+    margin-bottom: 40px;
+    margin-bottom: 48px;
+    color: rgb(237, 49, 206);
+    font-size: 36px;
+}
+.menu-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px, 1fr));
+    gap: 32px;
+}
+
+.menu-card{
+    background:linear-gradient(135deg, rgb(231, 31, 115)0%,rgb(207, 182, 182));
+    border: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition: transform 0.3s ease;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.menu-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.menu-card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-content{
+    padding: 24px;
+    text-align: center;
+}
+.card-content h3{
+    color:black;
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+.card-content p{
+    color:rgb(33, 31, 31);
+    margin-bottom: 16px;
+}
+.prince{
+    display: block;
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 16px;
+}
+.orden-btn{
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(223, 41, 147);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.orden-btn:hover{
+    background-color: rgb(201, 52, 102);
+    padding: 12px 5%;
+}
+.promo-section{
+    background:  linear-gradient(135deg, rgb(255, 113, 165)0%,rgb(224, 195, 220));
+    padding: 85px 5%;
+    text-align: center;
+}
+.promo-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 32px;
+}
+.promo-card{
+    background-color:rgb(250, 206, 221);
+    padding: 32px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+.promo-card h3{
+    color: rgb(211, 30, 196);
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+.promo-card p{
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: rgb(87, 64, 64);
+}
+.promo-prince{
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #111010;
+    margin-top: 16px;
+}
+.orden-btn{
+    padding: 16px 32px;
+    background-color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    color:rgb(214, 84, 175);
+}
+.orden-btn:hover{
+    background-color: rgb(226, 169, 210);
+}
+
+footer{
+    background-color: #111010;
+    color: white;
+    padding: 48px 5%;
+}
+.footer-content{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 32px;
+    margin-bottom: 32px;
+}
+
+
+.footer-section h3{
+    color: rgb(233, 34, 233);
+    margin-bottom: 16px;
+    text-align: center;
+    font-size: 24px;
+}
+.footer-section p{
+    margin-bottom: 12px;
+    text-align: center;
+}
+.footer-button{
+    text-align: center;
+    padding-top: 32px;
+    border-top: 1px solid rgb(255, 113, 165);
+}
+@media(max-width:768px){
+    .nav-links{
+        gap: 1rem;
+        font-size: 0.9rem;
+    }
+    .hero-content h2{
+        font-size: 2rem;
+    }
+    .hero p {
+        font-size: 2rem;
+    }
+}
+@media(max-width:992px){
+    .navbar{
+        gap:1rem 3%;
+        font-size: 0.9rem;
+    }
+    .menu-grip, .promo-container{
+        grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+        gap: 1.5rem;
+    }
+    .hero{
+        min-height: 350px;
+    }
+    .menu-section,.promo-section{
+        padding: 3rem 3%;
+    }
+
+}
+@media(max-width:768px){
+    .navbar{
+        flex-direction: column;
+        gap: 3rem;
+        padding: 1rem;
+    }
+    .logo h1{
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .nav-links{
+        gap: 1rem;
+        font-size: 0.9rem;
+        justify-content: center;
+    }
+    .hero{
+        min-height: 300px;
+        padding: 1.5rem;
+    }
+    .menu-grid,.promo-container{
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    .menu-card img{
+        height: 200px;
+    }
+    .card-content,.promo-card{
+        padding: 1.5rem 4%;
+    }
+    .menu-section,.promo-section{
+        padding: 2.5rem 4%;
+    }
+    .section-title{
+        margin-bottom: 2rem;
+    }
+    footer{
+        padding: 2rem 4%;
+    }
+    .footer-content{
+        gap: 1.5rem;
+    }
+}
